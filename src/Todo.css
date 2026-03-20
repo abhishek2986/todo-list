@@ -1,0 +1,171 @@
+section {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.todo-container {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-image: linear-gradient(100deg, #001214, #001f29);
+  color: white;
+  overflow: hidden;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 25vh;
+}
+
+section h1 {
+  font-size: 4.5rem;
+  text-align: center;
+  color: #fff;
+}
+
+.date-time {
+  font-size: 2rem;
+  text-align: center;
+  color: #fff;
+}
+
+/* FORM */
+form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 600px;
+  margin: auto;
+}
+
+form input {
+  flex: 1;
+  height: 48px;
+  padding: 0 12px;
+
+  font-size: 1.2rem;
+  border: none;
+  outline: none;
+
+  border-radius: 20px 0 0 20px;
+  background-color: #f2f3f4;
+}
+
+form button {
+  height: 48px;
+
+  padding: 0 20px;
+  border: none;
+  justify-content: center;
+  border-radius: 0 20px 20px 0;
+  background-color: #5dade2;
+  color: white;
+
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+form input::placeholder {
+  color: #555; /* FIXED */
+}
+
+form button:hover {
+  background-color: #3498db;
+}
+
+/* LIST */
+.myUnOrdList {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.todo-list {
+  list-style: none;
+  padding: 0;
+}
+
+/* TODO ITEM */
+.todo-item {
+  margin: 1.5rem auto;
+  font-size: 18px;
+  color: #1c2833;
+  border-radius: 25px;
+  background-color: #f2f3f4;
+
+  min-width: 320px;
+  max-width: 420px;
+  padding: 1rem 1.5rem;
+
+  display: grid;
+  grid-template-columns: 1fr auto auto; /* FIXED */
+  align-items: center; /* FIXED */
+  justify-content: center;
+  gap: 1rem;
+}
+ul {
+  padding: 0;
+}
+/* TEXT */
+.todo-item span {
+  word-break: break-word;
+  display: flex;
+  align-items: center; /* FIXED */
+}
+
+/* BUTTONS */
+.check-btn,
+.delete-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 1.5rem;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: none;
+}
+
+.check-btn {
+  background-color: #2ecc71;
+  color: white;
+}
+
+.delete-btn {
+  background-color: #e74c3c;
+  color: white;
+}
+
+/* COMPLETED TASK */
+.checkList {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* CLEAR BUTTON */
+.clear-btn {
+  background-color: #e74c3c;
+  font-size: 1.4rem;
+  padding: 0.8rem 2rem;
+  border-radius: 8px;
+  margin-top: 20px;
+  cursor: pointer;
+  color: white;
+  border: none;
+}
+
+.clear-btn:hover {
+  background-color: #c0392b;
+}
